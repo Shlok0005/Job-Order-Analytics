@@ -1,0 +1,27 @@
+{
+  "project": "Job Order Analysis Dashboard",
+  "description": "List of Python libraries required to run the analysis script.",
+  "dependencies": [
+    {
+      "package": "pandas",
+      "purpose": "Data manipulation and Excel export"
+    },
+    {
+      "package": "matplotlib",
+      "purpose": "Creating interactive graphs and charts"
+    },
+    {
+      "package": "seaborn",
+      "purpose": "Enhanced visual styling for charts"
+    },
+    {
+      "package": "numpy",
+      "purpose": "Numerical calculations"
+    },
+    {
+      "package": "openpyxl",
+      "purpose": "Required engine to write/save the .xlsx Excel report"
+    }
+  ],
+  "pip_install_command": "pip install pandas matplotlib seaborn numpy openpyxl"
+}
